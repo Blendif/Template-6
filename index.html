@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mazika Tech - Web Development & Coding Tutorials</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    /* Custom styles for sticky header and carousel */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+    }
+    .carousel {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+    .carousel-item {
+      flex: 0 0 100%;
+      scroll-snap-align: start;
+    }
+    /* Smooth scrolling for mobile */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky-header py-4 px-6 shadow-md">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-purple-600">Mazika Tech</h1>
+      <div class="space-x-4">
+        <a href="#home" class="text-gray-600 hover:text-purple-600">Home</a>
+        <a href="#services" class="text-gray-600 hover:text-purple-600">Services</a>
+        <a href="#testimonials" class="text-gray-600 hover:text-purple-600">Testimonials</a>
+        <a href="#contact" class="text-gray-600 hover:text-purple-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="bg-gradient-to-r from-purple-600 to-blue-500 text-white py-16 px-6 text-center">
+    <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Build Your Future with <span class="text-yellow-300">Aliyu Adamu Mazika</span></h1>
+    <p class="text-lg md:text-xl max-w-xl mx-auto mb-6">Affordable web development and coding tutorials to empower students and businesses with digital solutions.</p>
+    <a href="#contact" class="inline-block bg-yellow-300 hover:bg-yellow-400 text-black font-bold py-3 px-6 rounded-full transition">Get Started Now</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="py-12 px-6 max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-4">Why Mazika Tech?</h2>
+    <p class="text-gray-700 text-lg">As a computer science student, Aliyu Adamu Mazika delivers high-quality, budget-friendly tech solutions. From building websites to teaching coding, I help you succeed in the digital world.</p>
+    <!-- Portfolio Image Placeholder -->
+    <div class="mt-6">
+      <img src="https://via.placeholder.com/600x300?text=Website+Project" alt="Website Project" class="mx-auto rounded-lg shadow-md">
+      <p class="text-sm text-gray-500 mt-2">Replace with your portfolio image of a website or coding project (recommended 600x300px).</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="bg-white py-12 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Our Services</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-left">
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Website Development</h3>
+          <p class="text-gray-600 mb-2">Custom websites for businesses and portfolios, built with modern tools like HTML, CSS, and JavaScript.</p>
+          <p class="font-bold text-purple-600">₦20,000 <span class="text-sm text-gray-500">(Starting Price)</span></p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Coding Tutorials</h3>
+          <p class="text-gray-600 mb-2">1:1 or group sessions to learn Python, JavaScript, or web development, tailored for beginners.</p>
+          <p class="font-bold text-purple-600">₦5,000 <span class="text-sm text-gray-500">(Per Session)</span></p>
+        </div>
+        <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">App Prototyping</h3>
+          <p class="text-gray-600 mb-2">Design and develop basic mobile app prototypes for your startup or project idea.</p>
+          <p class="font-bold text-purple-600">₦30,000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section (Carousel) -->
+  <section id="testimonials" class="py-12 px-6 max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-8">What Clients Say</h2>
+    <div class="carousel">
+      <div class="carousel-item bg-white p-6 rounded-lg shadow mx-2">
+        <p class="italic">"Aliyu built my e-commerce site in a week, and it’s amazing!"</p>
+        <p class="mt-4 font-bold text-purple-600">– Fatima B., Small Business Owner, Damaturu</p>
+      </div>
+      <div class="carousel-item bg-white p-6 rounded-lg shadow mx-2">
+        <p class="italic">"The coding tutorials helped me pass my final-year project!"</p>
+        <p class="mt-4 font-bold text-purple-600">– Emmanuel C., Computer Science Student, UNIMAID</p>
+      </div>
+      <div class="carousel-item bg-white p-6 rounded-lg shadow mx-2">
+        <p class="italic">"My app prototype got me funding for my startup idea."</p>
+        <p class="mt-4 font-bold text-purple-600">– Sarah J., Entrepreneur, Kano</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA with Form -->
+  <section id="contact" class="bg-purple-50 py-12 px-6 text-center">
+    <h3 class="text-2xl font-bold mb-4">Ready to Build Your Tech Future?</h3>
+    <p class="mb-6 text-gray-700">Sign up for a free consultation or subscribe to our coding tutorials!</p>
+    <form class="max-w-md mx-auto space-y-4" action="https://checkout.flutterwave.com/v3/hosted/pay/mock_mazikatech_987654" method="GET">
+      <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-600" required>
+      <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-600" required>
+      <input type="text" placeholder="Your Project or Learning Goal" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-600">
+      <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-full transition w-full">Subscribe to Coding Tutorials</button>
+    </form>
+    <p class="mt-4">Or <a href="https://wa.me/2347067814049" target="_blank" class="text-purple-600 hover:underline">reach us on WhatsApp</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-4">
+    <p>&copy; 2025 Mazika Tech | Layin PS, Damaturu | Built by KLYRO</p>
+  </footer>
+
+</body>
+</html>￼Enter
